@@ -1,6 +1,13 @@
 [Home](Home)
 
-[Getting Started](Getting-Started)
+[Getting Started](Getting-started)
+[Terminology](Terminology)
+
+**About Cascades**
+* [Design consideration](Design-consideration)
+* [General architecture](General-architecture)
+
+[Components library](Components-library)
 
 <!--
 **About Cascades**

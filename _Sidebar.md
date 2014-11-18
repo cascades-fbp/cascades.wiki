@@ -11,8 +11,10 @@
 * [Installing from binary distribution](Installing-from-binary-distro)
 * [Installing from sources](Installing-from-sources)
 
-**Configuration**
-* [Components library](Components-library)
+**Usage**
+* [Writing flows](Writing-flows)
+* [Running flows](Running-flows)
+* [Manage components library](Components-library)
 
 **Application examples**
 * [Event processing pipeline](Event-processing-pipeline)

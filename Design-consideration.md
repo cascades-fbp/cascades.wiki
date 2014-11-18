@@ -39,7 +39,7 @@ Example of FBP DSL:
 Forward OUT -> IN Log(core/console)
 ```
 
-Example of the same flow written JSON DSL:
+Example of the same flow written in JSON DSL:
 
 ```
 {

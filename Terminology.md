@@ -1,4 +1,4 @@
-Across this Wiki we are using different terms and concepts from the Dataflow and FBP domains. You can read more about it at the following URL: [FlowBased Wiki](https://github.com/flowbased/flowbased.org/wiki)
+Across this Wiki we are using different terms and concepts from the Dataflow and FBP domains. You can read more about it in [FlowBased Wiki](https://github.com/flowbased/flowbased.org/wiki)
 
 ## Additional sources of documentation
 

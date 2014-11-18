@@ -1,6 +1,7 @@
 [Home](Home)
 
 [Getting Started](Getting-started)
+
 [Terminology](Terminology)
 
 **About Cascades**

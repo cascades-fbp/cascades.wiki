@@ -12,9 +12,9 @@
 * [Installing from sources](Installing-from-sources)
 
 **Usage**
+* [Manage components library](Components-library)
 * [Writing flows](Writing-flows)
 * [Running flows](Running-flows)
-* [Manage components library](Components-library)
 
 **Application examples**
 * [Event processing pipeline](Event-processing-pipeline)

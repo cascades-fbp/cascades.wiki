@@ -2,11 +2,7 @@
 
 The Cascades framework requires the latest stable Go release. If you don't have Go installed, read the official [Go installation guide](http://golang.org/doc/install). 
 
-Then you need to [download](http://zeromq.org/intro:get-the-software) ZeroMQ or install using the package manager of your choice (e.g. `brew install zmq` under OSX)
-
-All Go dependencies are shipped with the source code (vendored with [godep](https://github.com/tools/godep)).
-
-
+Then you need to [download](http://zeromq.org/intro:get-the-software) ZeroMQ or install using the package manager of your choice (e.g. `brew install zmq` under OSX).
 
 ## Building runtime
 

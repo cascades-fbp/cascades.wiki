@@ -13,7 +13,7 @@ import argparse
 parser = argparse.ArgumentParser(
    description='Cascades component for passing IPs through and logging them to stdout')
 parser.add_argument(
-   "-debug", "--debug", help="Enable debug mode", action="store_true")
+   "-debug", "--debug", help="Enable debug mode")
 parser.add_argument(
    "-json", "--json", help="Print component registration data in JSON", action="store_true")
 parser.add_argument(
@@ -97,6 +97,8 @@ while True:
 ## Complete example of a Passthru component
 
 ```
+#!/usr/bin/env python
+
 import argparse
 import zmq
 import sys
@@ -107,7 +109,7 @@ def main():
     parser = argparse.ArgumentParser(
         description='Cascades component for passing IPs through and logging them to stdout')
     parser.add_argument(
-        "-debug", "--debug", help="Enable debug mode", action="store_true")
+        "-debug", "--debug", help="Enable debug mode")
     parser.add_argument(
         "-json", "--json", help="Print component registration data in JSON", action="store_true")
     parser.add_argument(
@@ -145,11 +147,21 @@ def main():
     out_port.connect(out_addr)
 
     while True:
-        print "Waiting for IP..."
+        if args.debug:
+            sys.stdout.write("Waiting for IP...\n")
+            sys.stdout.flush()
+
         parts = in_port.recv_multipart()
-        print "IN Port: Received: %r" % parts
+
+        if args.debug:
+            sys.stdout.write("IN Port: Received: %r" % parts)
+            sys.stdout.flush()
+
         out_port.send_multipart(parts)
-        print "OUT Port: Forwarded"
+
+        if args.debug:
+            sys.stdout.write("OUT Port: Forwarded!\n")
+            sys.stdout.flush()
 
 if __name__ == '__main__':
     try:

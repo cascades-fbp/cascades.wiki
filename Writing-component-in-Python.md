@@ -1,4 +1,6 @@
-Writing components for Cascades in Python is very simple. First of all you need to install the ZeroMQ library itself and then install the Python bindings as described in the [ZeroMQ Python Bindings documentation](http://zeromq.org/bindings:python).
+## Prerequisites
+
+The communication between components is implemented using ZeroMQ, which needs to be installed on your machine as described in the [ZeroMQ Python Bindings documentation](http://zeromq.org/bindings:python).
 
 ## Step by step tutorial
 

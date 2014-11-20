@@ -1,7 +1,5 @@
 [Home](Home)
 
-[Getting Started](Getting-started)
-
 **About Cascades**
 * [Terminology](Terminology)
 * [Design consideration](Design-consideration)

@@ -1,3 +1,8 @@
+If you are new to programming ZeroMQ with Node.js the following resources are recommended for review:
+
+ * [http://www.slideshare.net/fedario/zero-mq-with-nodejs](http://www.slideshare.net/fedario/zero-mq-with-nodejs)
+ * [http://naviger.com/?p=39](http://naviger.com/?p=39)
+
 ## Prerequisites
 
 The communication between components is implemented using ZeroMQ, which needs to be installed on your machine as described in the [ZeroMQ Node.JS Bindings documentation](http://zeromq.org/bindings:node-js).

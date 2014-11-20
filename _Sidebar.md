@@ -25,4 +25,4 @@
 * [Writing component in Go](Writing-component-in-Go)
 * [Writing component in Python](Writing-component-in-Python)
 * [Writing component in JavaScript](Writing-component-in-JavaScript)
-* [Writing component in Java](Writing-component-in-Java)
+* [Writing component in other languages](Writing-component-in-other)

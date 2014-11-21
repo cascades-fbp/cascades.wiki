@@ -15,7 +15,7 @@ import argparse
 parser = argparse.ArgumentParser(
    description='Cascades component for passing IPs through and logging them to stdout')
 parser.add_argument(
-   "-debug", "--debug", help="Enable debug mode")
+   "-debug", "--debug", help="Enable debug mode", action="store_true")
 parser.add_argument(
    "-json", "--json", help="Print component registration data in JSON", action="store_true")
 parser.add_argument(
@@ -111,7 +111,7 @@ def main():
     parser = argparse.ArgumentParser(
         description='Cascades component for passing IPs through and logging them to stdout')
     parser.add_argument(
-        "-debug", "--debug", help="Enable debug mode")
+        "-debug", "--debug", help="Enable debug mode", action="store_true")
     parser.add_argument(
         "-json", "--json", help="Print component registration data in JSON", action="store_true")
     parser.add_argument(

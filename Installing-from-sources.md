@@ -15,7 +15,7 @@ mkdir cascades-fbp
 Checkout the sources from Github treating the current folder as a GOPATH directory:
 
 ```
-GOPATH=`pwd` go get -d github.com/cascades-fbp/cascades.git
+GOPATH=`pwd` go get -d github.com/cascades-fbp/cascades
 ```
 
 Compile the runtime CLI:
